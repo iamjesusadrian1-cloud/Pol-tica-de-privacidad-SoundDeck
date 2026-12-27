@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad - SoundDeck</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #000000;
+      color: #ffffff;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    header {
+      background: #000000;
+      padding: 25px 0;
+      border-bottom: 1px solid #1a1a1a;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-content {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 30px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .logo {
+      width: 48px;
+      height: 48px;
+      background: #000000;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #222222;
+    }
+
+    .logo svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    .brand-name {
+      font-size: 24px;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: 1px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 30px 80px;
+    }
+
+    .title-section {
+      text-align: center;
+      margin-bottom: 40px;
+      padding-bottom: 25px;
+      border-bottom: 1px solid #1a1a1a;
+    }
+
+    .title-section h1 {
+      font-size: 2.2rem;
+      color: #ffffff;
+      margin-bottom: 10px;
+      letter-spacing: 0.5px;
+    }
+
+    .title-section .subtitle {
+      color: #888888;
+      font-size: 0.95rem;
+    }
+
+    .intro {
+      margin-bottom: 40px;
+      padding-left: 15px;
+      border-left: 2px solid #ffffff;
+      font-size: 0.95rem;
+      color: #cccccc;
+    }
+
+    .section {
+      margin-bottom: 35px;
+    }
+
+    .section h2 {
+      font-size: 1.25rem;
+      color: #ffffff;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+
+    .section p,
+    .section li {
+      color: #bbbbbb;
+      font-size: 0.95rem;
+      margin-bottom: 8px;
+    }
+
+    .section ul {
+      list-style: none;
+      padding-left: 0;
+      margin-top: 10px;
+    }
+
+    .section ul li {
+      padding-left: 18px;
+      position: relative;
+    }
+
+    .section ul li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 11px;
+      width: 5px;
+      height: 5px;
+      background: #ffffff;
+      border-radius: 50%;
+    }
+
+    .section ol {
+      padding-left: 22px;
+      margin-top: 10px;
+    }
+
+    .section ol li {
+      margin-bottom: 8px;
+    }
+
+    .section ol li::marker {
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .contact-box {
+      margin-top: 45px;
+      padding-top: 30px;
+      border-top: 1px solid #1a1a1a;
+      text-align: center;
+    }
+
+    .contact-box h2 {
+      color: #ffffff;
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .contact-box p {
+      color: #bbbbbb;
+      margin-bottom: 15px;
+      font-size: 0.95rem;
+    }
+
+    .contact-box .email {
+      display: inline-block;
+      background: #ffffff;
+      color: #000000;
+      padding: 12px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: opacity 0.2s, transform 0.2s;
+      word-break: break-all;
+    }
+
+    .contact-box .email:hover {
+      opacity: 0.85;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px 20px;
+      color: #666666;
+      font-size: 0.85rem;
+      border-top: 1px solid #1a1a1a;
+    }
+
+    footer .brand {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 25px 15px 60px;
+      }
+
+      .title-section h1 {
+        font-size: 1.5rem;
+      }
+
+      .header-content {
+        padding: 0 15px;
+      }
+
+      .brand-name {
+        font-size: 20px;
+      }
+
+      .logo {
+        width: 40px;
+        height: 40px;
+      }
+
+      .logo svg {
+        width: 24px;
+        height: 24px;
+      }
+
+      .section h2 {
+        font-size: 1.1rem;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #000000;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #333333;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <div class="logo">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="6" y="16" width="6" height="16" rx="3" fill="#FFFFFF"/>
+          <rect x="16" y="10" width="6" height="28" rx="3" fill="#FFFFFF"/>
+          <path d="M28 15 L42 24 L28 33 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="brand-name">SoundDeck</div>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <div class="title-section">
+      <h1>Política de Privacidad</h1>
+      <p class="subtitle">Última actualización: 15 de junio de 2024</p>
+    </div>
+
+    <div class="intro">
+      <p>
+        En <strong>SoundDeck</strong> nos tomamos muy en serio tu privacidad. Esta Política de Privacidad
+        explica cómo funciona la aplicación respecto a tus datos y archivos. Al utilizar SoundDeck,
+        aceptas las prácticas descritas en este documento.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>1. Información que recopilamos</h2>
+      <p>
+        <strong>SoundDeck no recopila datos personales.</strong> La aplicación está diseñada para
+        funcionar de forma completamente local, sin cuentas de usuario, sin registros y sin envío
+        de información a servidores externos.
+      </p>
+      <ul>
+        <li>No solicitamos nombre, correo electrónico ni datos de contacto.</li>
+        <li>No creamos perfiles de usuario ni cuentas en la nube.</li>
+        <li>No rastreamos tu actividad ni utilizamos identificadores publicitarios.</li>
+        <li>No utilizamos cookies ni tecnologías de seguimiento.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>2. Datos almacenados localmente</h2>
+      <p>
+        Para que la aplicación funcione correctamente, SoundDeck guarda cierta información
+        únicamente en tu dispositivo. Estos datos nunca salen de tu teléfono o computadora:
+      </p>
+      <ul>
+        <li>Listas de reproducción creadas por ti.</li>
+        <li>Preferencias de la aplicación (tema, ecualizador, orden de reproducción).</li>
+        <li>Historial de reproducción local, si la función está activada.</li>
+        <li>Metadatos de tus archivos de audio (título, artista, álbum, carátula).</li>
+      </ul>
+      <p>
+        Puedes eliminar todos estos datos en cualquier momento desde los ajustes de la aplicación
+        o desinstalándola por completo.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>3. Acceso a archivos y permisos</h2>
+      <p>
+        SoundDeck solicita únicamente los permisos necesarios para reproducir tu música local:
+      </p>
+      <ul>
+        <li><strong>Acceso a archivos multimedia:</strong> necesario para leer y reproducir tus archivos de audio.</li>
+        <li><strong>Almacenamiento (según la versión de Android):</strong> para leer la carpeta de música y guardar listas de reproducción.</li>
+        <li><strong>Notificaciones (opcional):</strong> para mostrar los controles de reproducción en la pantalla de bloqueo.</li>
+      </ul>
+      <p>
+        La aplicación no accede a contactos, cámara, micrófono, ubicación ni otros datos ajenos
+        a la reproducción de música.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>4. Uso de internet</h2>
+      <p>
+        SoundDeck está diseñada para funcionar sin conexión. Sin embargo, puede solicitar acceso a
+        internet en casos puntuales:
+      </p>
+      <ul>
+        <li>Comprobación de actualizaciones de la aplicación.</li>
+        <li>Descarga de carátulas o metadatos, solo si el usuario lo activa manualmente.</li>
+        <li>Envío de informes de error anónimos, únicamente con tu consentimiento previo.</li>
+      </ul>
+      <p>
+        En ningún caso se envían tus archivos de música ni tus listas de reproducción a servidores externos.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>5. Compartición de datos con terceros</h2>
+      <p>
+        SoundDeck <strong>no comparte, vende ni alquila datos</strong> con terceros. No integramos
+        SDKs de publicidad, redes sociales ni herramientas de análisis que recopilen información personal.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>6. Seguridad</h2>
+      <p>
+        Como tus datos permanecen únicamente en tu dispositivo, la seguridad de los mismos depende
+        de las medidas de protección de tu propio equipo. Recomendamos mantener tu dispositivo
+        actualizado y protegido con contraseña o bloqueo biométrico.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>7. Menores de edad</h2>
+      <p>
+        SoundDeck no está dirigida específicamente a menores de edad y no recopila datos personales
+        de ningún usuario, independientemente de su edad.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>8. Cambios en esta Política de Privacidad</h2>
+      <p>
+        Podemos actualizar esta Política de Privacidad para reflejar cambios en la aplicación o en
+        la legislación aplicable. La fecha de última actualización aparece al inicio de esta página.
+        El uso continuado de SoundDeck tras cualquier cambio implica la aceptación de la nueva versión.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>9. Tus derechos</h2>
+      <p>
+        Dado que SoundDeck no recopila datos personales, no existe información tuya almacenada en
+        servidores externos que debamos eliminar o modificar. No obstante, puedes:
+      </p>
+      <ul>
+        <li>Eliminar todos los datos locales borrando la caché o desinstalando la aplicación.</li>
+        <li>Contactarnos para resolver cualquier duda sobre esta política.</li>
+      </ul>
+    </div>
+
+    <div class="contact-box">
+      <h2>¿Tienes preguntas?</h2>
+      <p>
+        Si tienes dudas sobre esta Política de Privacidad o sobre el funcionamiento de SoundDeck,
+        no dudes en contactarnos.
+      </p>
+      <a href="mailto:web.i.am.jesus.adrian.1@gmail.com" class="email">web.i.am.jesus.adrian.1@gmail.com</a>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2024 <span class="brand">SoundDeck</span>. Todos los derechos reservados.</p>
+    <p style="margin-top: 6px;">Reproductor de música local.</p>
+  </footer>
+
+</body>
+</html>
